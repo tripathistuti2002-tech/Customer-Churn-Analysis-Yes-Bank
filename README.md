@@ -206,25 +206,25 @@ The Power BI report consists of five interactive pages.
 The dashboard answers the core business questions as follows:
 
 1. **What is the overall customer churn rate?**
-2. **20.37%** overall across **10,000** customers (**79.63%** retention).
-3. **How many customers have exited compared to retained customers?**
-4. **2,037 exited** vs. **7,963 retained** out of **10,000** customers.
-5. **Which geographical region has the highest customer attrition?**
-6. **Germany** at **32.44%**—roughly double **France (16.15%)** and **Spain (16.67%)**—losing ~0.8K customers despite having roughly half of France's customer base (~2.5K vs. ~5K), with **67.56%** retention in Germany vs. **83.85%** (France) and **83.33%** (Spain).
-7. **Which gender segment experiences higher churn?**
-8. **Female customers** at **25.07%** vs. **16.46%** for men; women represent **~45%** of customers but **~60%** of exits across all regions, highest among **German women (37.55%)** (with German men at **27.81%**).
-9. **Which age groups contribute most to customer exits?**
-10.  Exits peak in the **mid-40s to 50s** (with **ages 40+** driving heavy exits), while retained customers peak in their **mid-30s**.
-11. **How does customer tenure differ between exited and retained customers?**
-12.  Average tenure is **~4.9 years** for both exited and retained customers, so tenure alone does not separate churners from stayers.
-13. **Which credit card category has the highest number of exits?**
-14. Credit card holders account for **~70%** of exits, matching their **~70%** share of all customers (indicating card ownership alone does not drive churn), while annual exits rose from **~400 in 2016 to ~650 in 2019**.
-15. **How does customer activity status relate to churn?**
-16. Tracked alongside geography on the **Churn Overview** page while overall churn stays concentrated in **Germany, women, and ages 40+**.
-17. **What are the monthly churn and retention trends?**
-18.  Monthly churn stays steady between **17.9% and 21.4%** with no strong seasonality—lowest in **February (17.90%)** and **July (18.03%)** and highest in **January (21.37%)** and **November (21.36%)**, indicating a structural pattern.
-19. **Who are the top 10 high-value customers who exited the bank?**
-20. The top 10 exited customers by estimated salary all earn around **~199K**, and **9 of 10 held only one product**, pointing to a cross-sell and engagement opportunity.
+   **20.37%** overall across **10,000** customers (**79.63%** retention).
+2. **How many customers have exited compared to retained customers?**
+ **2,037 exited** vs. **7,963 retained** out of **10,000** customers.
+3. **Which geographical region has the highest customer attrition?**
+ **Germany** at **32.44%**—roughly double **France (16.15%)** and **Spain (16.67%)**—losing ~0.8K customers despite having roughly half of France's customer base (~2.5K vs. ~5K), with **67.56%** retention in Germany vs. **83.85%** (France) and **83.33%** (Spain).
+4. **Which gender segment experiences higher churn?**
+ **Female customers** at **25.07%** vs. **16.46%** for men; women represent **~45%** of customers but **~60%** of exits across all regions, highest among **German women (37.55%)** (with German men at **27.81%**).
+5. **Which age groups contribute most to customer exits?**
+ Exits peak in the **mid-40s to 50s** (with **ages 40+** driving heavy exits), while retained customers peak in their **mid-30s**.
+6. **How does customer tenure differ between exited and retained customers?**
+  Average tenure is **~4.9 years** for both exited and retained customers, so tenure alone does not separate churners from stayers.
+7. **Which credit card category has the highest number of exits?**
+ Credit card holders account for **~70%** of exits, matching their **~70%** share of all customers (indicating card ownership alone does not drive churn), while annual exits rose from **~400 in 2016 to ~650 in 2019**.
+8. **How does customer activity status relate to churn?**
+ Tracked alongside geography on the **Churn Overview** page while overall churn stays concentrated in **Germany, women, and ages 40+**.
+9. **What are the monthly churn and retention trends?**
+- Monthly churn stays steady between **17.9% and 21.4%** with no strong seasonality—lowest in **February (17.90%)** and **July (18.03%)** and highest in **January (21.37%)** and **November (21.36%)**, indicating a structural pattern.
+10. **Who are the top 10 high-value customers who exited the bank?**
+- The top 10 exited customers by estimated salary all earn around **~199K**, and **9 of 10 held only one product**, pointing to a cross-sell and engagement opportunity.
 ---
 
 ##  10. Business Recommendations
