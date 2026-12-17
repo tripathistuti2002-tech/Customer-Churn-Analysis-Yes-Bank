@@ -111,15 +111,15 @@ A dedicated Date table is required for reliable month sorting and time-based ana
 
 Developed DAX measures to calculate important business KPIs.
 
-| DAX Measure | Business Purpose |
-|---|---|
-| Total Customers | Calculates the overall customer base |
-| Total Exit Customer Count | Counts customers who exited the bank |
-| Total Retain Customers | Counts customers retained by the bank |
-| Churn Percentage | Calculates the percentage of exited customers |
-| Retention Percentage | Calculates the percentage of retained customers |
-| Average Tenure of Exited Customers | Measures the average tenure of customers who left |
-| Average Tenure of Retained Customers | Measures the average tenure of retained customers |
+| DAX Measure | Business Purpose | Key Findings Highlights |
+|---|---|---|
+| **Total Customers** | Calculates the overall customer base | **10,000** customers (France ~5K, Germany ~2.5K, Spain remaining; ~45% women, ~70% card holders) |
+| **Total Exit Customer Count** | Counts customers who exited the bank | **2,037** exits (~0.8K in Germany; ~60% of exits are women; grew from ~400 in 2016 to ~650 in 2019) |
+| **Total Retain Customers** | Counts customers retained by the bank | **7,963** retained customers (peaking in mid-30s age group) |
+| **Churn Percentage** | Calculates the percentage of exited customers | **20.37%** overall; **32.44%** in Germany vs. **16.15%** (France) & **16.67%** (Spain); **25.07%** female vs. **16.46%** male (**37.55%** for German women) |
+| **Retention Percentage** | Calculates the percentage of retained customers | **79.63%** overall; Germany **67.56%**, France **83.85%**, Spain **83.33%** |
+| **Average Tenure of Exited Customers** | Measures the average tenure of customers who left | **~4.9 years** (nearly identical to retained customers; tenure alone does not separate leavers from stayers) |
+| **Average Tenure of Retained Customers** | Measures the average tenure of retained customers | **~4.9 years** (nearly identical to exited customers) |
 
 ### Core KPI Formulas
 
@@ -146,17 +146,17 @@ The Power BI report consists of five interactive pages.
 
 **Purpose:** Provides an executive-level overview of customer attrition and retention performance.
 
-**KPIs:**
-- Total Customers
-- Total Exited Customers
-- Churn Percentage
-- Retention Percentage
-- Average Tenure of Exited Customers
+**KPIs & Takeaways:**
+- **Total Customers:** **10,000** customers (France ~5K, Germany ~2.5K, Spain remaining; ~45% women, ~70% card holders).
+- **Total Exited Customers:** **2,037** customers (~0.8K in Germany; ~60% of exits are women; yearly exits rose from ~400 in 2016 to ~650 in 2019).
+- **Churn Percentage:** **20.37%** overall—highest in **Germany (32.44%)**, **women (25.07%)**, and **ages 40+**.
+- **Retention Percentage:** **79.63%** overall—**83.85%** in France, **83.33%** in Spain, and **67.56%** in Germany.
+- **Average Tenure of Exited Customers:** **~4.9 years**—nearly identical to retained customers (~4.9 years), so tenure alone does not separate churners from stayers.
 
-**Visualizations:**
-- Monthly Churn Rate Trend – Line Chart
-- Customers by Geography and Active/Inactive Status – Bar Chart
-- Churn Rate by Gender – Pie Chart
+**Visualizations & Findings:**
+- **Monthly Churn Rate Trend – Line Chart:** Stays in a narrow **17.9%–21.4%** band with no strong seasonality (lows in **Feb at 17.90%** and **Jul at 18.03%**; highs in **Jan at 21.37%** and **Nov at 21.36%**), indicating a structural retention issue.
+- **Customers by Geography and Active/Inactive Status – Bar Chart:** France has roughly twice as many customers as Germany (~5K vs. ~2.5K) yet both see ~0.8K exits, making **Germany** the single biggest lever to reduce churn.
+- **Churn Rate by Gender – Pie Chart:** **Female churn (25.07%)** exceeds **male churn (16.46%)** across every region (women are ~45% of customers but ~60% of exits; **German women** hit **37.55%**).
 
 **Filters:** Year, Month.
 
@@ -164,10 +164,10 @@ The Power BI report consists of five interactive pages.
 
 **Purpose:** Analyzes customer distribution and demographic patterns.
 
-**Visualizations:**
-- Exited Customers by Credit Card Category – Clustered Bar Chart
-- Customers by Geography and Credit Card Category – Stacked Bar Chart
-- Customer Distribution by Gender – Pie Chart
+**Visualizations & Findings:**
+- **Exited Customers by Credit Card Category – Clustered Bar Chart:** Card holders account for **~70% of exits**, matching their **~70% share** of total customers—showing card ownership alone does not drive churn, even as yearly exits rose from **~400 (2016) to ~650 (2019)**.
+- **Customers by Geography and Credit Card Category – Stacked Bar Chart:** Breaks down the **10,000** customer base and **~70%** card penetration across **France (~5K)**, **Germany (~2.5K)**, and **Spain**.
+- **Customer Distribution by Gender – Pie Chart:** Women make up **~45%** of customers but account for **~60% of exits** (**25.07%** female churn vs. **16.46%** male churn; **German women** reach **37.55%**).
 
 **Filters:** Geography, Gender.
 
@@ -175,12 +175,12 @@ The Power BI report consists of five interactive pages.
 
 **Purpose:** Identifies customer segments and factors associated with higher attrition.
 
-**Visualizations:**
-- Churn Rate by Geography and Gender – Matrix
-- Exited vs. Retained Customers by Geography – Clustered Column Chart
-- Exited vs. Retained Customers by Age – Line Chart
-- Average Tenure of Exited vs. Retained Customers – Bar Chart
-- Top 10 Exited Customers by Estimated Salary – Table
+**Visualizations & Findings:**
+- **Churn Rate by Geography and Gender – Matrix:** **Female churn is 25.07%** vs. **16.46% for men** across all regions, with **German women** highest at **37.55%** and **German men** at **27.81%**; overall churn is **32.44% in Germany** vs. **16.15%** (France) and **16.67%** (Spain).
+- **Exited vs. Retained Customers by Geography – Clustered Column Chart:** Out of **10,000** customers (**2,037 exited**, **7,963 retained**), **Germany** has roughly half of **France's** customer base (~2.5K vs. ~5K) but loses a similar count (~0.8K each), with retention at **67.56%** in Germany vs. **83.85%** (France) and **83.33%** (Spain).
+- **Exited vs. Retained Customers by Age – Line Chart:** Exits peak among customers in their **mid-40s to 50s** (with **40+** carrying heavy attrition), whereas retained customers peak in their **mid-30s**.
+- **Average Tenure of Exited vs. Retained Customers – Bar Chart:** Average tenure is **~4.9 years** for both exited and retained customers, showing tenure alone does not separate leavers from stayers.
+- **Top 10 Exited Customers by Estimated Salary – Table:** Top 10 salary-based exits all earn near **~199K**, and **9 of 10 held only one product**, highlighting a cross-sell and engagement gap.
 
 **Filters:** Credit Card Category, Gender.
 
@@ -188,35 +188,43 @@ The Power BI report consists of five interactive pages.
 
 **Purpose:** Evaluates customer retention performance and customer loyalty patterns.
 
-**KPIs:**
-- Retention Percentage
-- Total Retained Customers
+**KPIs & Findings:**
+- **Retention Percentage:** **79.63%** overall across **10,000** customers—**83.85%** in France, **83.33%** in Spain, and **67.56%** in Germany.
+- **Total Retained Customers:** **7,963** customers retained overall, peaking in the **mid-30s** age group (while exits peak in the **mid-40s to 50s**).
 
-**Visualizations:**
-- Monthly Retention Rate Trend – Area Chart
-- Retained Customers and Retention Rate by Geography and Gender – Combo Chart
-- Retained Customers by Gender – Doughnut Chart
-- Exits by Credit Card Category – Doughnut Chart
+**Visualizations & Findings:**
+- **Monthly Retention Rate Trend – Area Chart:** Reflects steady monthly performance with no strong seasonality (matching monthly churn of **17.9%–21.4%**, with lows in **Feb at 17.90%** and **Jul at 18.03%** and highs in **Jan at 21.37%** and **Nov at 21.36%**).
+- **Retained Customers and Retention Rate by Geography and Gender – Combo Chart:** Highlights **67.56%** retention in **Germany** vs. **83.85%** (France) and **83.33%** (Spain), plus the gender gap across all regions (**25.07%** female vs. **16.46%** male churn; **37.55%** for German women and **27.81%** for German men).
+- **Retained Customers by Gender – Doughnut Chart:** Reflects higher retention among men (**16.46%** male churn vs. **25.07%** female churn, where women are **~45%** of customers but **~60%** of exits).
+- **Exits by Credit Card Category – Doughnut Chart:** Shows card holders represent **~70%** of exits matching their **~70%** share of customers, while yearly exits climbed from **~400 (2016) to ~650 (2019)**.
 
 **Filters:** Year, Gender.
-
 ---
 
-##  9. Key Business Questions Answered
+## 9. Key Business Questions Answered
 
-The dashboard is designed to answer the following business questions:
+The dashboard answers the core business questions as follows:
 
-1. What is the overall customer churn rate?
-2. How many customers have exited compared to retained customers?
-3. Which geographical region has the highest customer attrition?
-4. Which gender segment experiences higher churn?
-5. Which age groups contribute most to customer exits?
-6. How does customer tenure differ between exited and retained customers?
-7. Which credit card category has the highest number of exits?
-8. How does customer activity status relate to churn?
-9. What are the monthly churn and retention trends?
-10. Who are the top 10 high-value customers who exited the bank?
-
+1. **What is the overall customer churn rate?**
+2. **20.37%** overall across **10,000** customers (**79.63%** retention).
+3. **How many customers have exited compared to retained customers?**
+4. **2,037 exited** vs. **7,963 retained** out of **10,000** customers.
+5. **Which geographical region has the highest customer attrition?**
+6. **Germany** at **32.44%**—roughly double **France (16.15%)** and **Spain (16.67%)**—losing ~0.8K customers despite having roughly half of France's customer base (~2.5K vs. ~5K), with **67.56%** retention in Germany vs. **83.85%** (France) and **83.33%** (Spain).
+7. **Which gender segment experiences higher churn?**
+8. **Female customers** at **25.07%** vs. **16.46%** for men; women represent **~45%** of customers but **~60%** of exits across all regions, highest among **German women (37.55%)** (with German men at **27.81%**).
+9. **Which age groups contribute most to customer exits?**
+10.  Exits peak in the **mid-40s to 50s** (with **ages 40+** driving heavy exits), while retained customers peak in their **mid-30s**.
+11. **How does customer tenure differ between exited and retained customers?**
+12.  Average tenure is **~4.9 years** for both exited and retained customers, so tenure alone does not separate churners from stayers.
+13. **Which credit card category has the highest number of exits?**
+14. Credit card holders account for **~70%** of exits, matching their **~70%** share of all customers (indicating card ownership alone does not drive churn), while annual exits rose from **~400 in 2016 to ~650 in 2019**.
+15. **How does customer activity status relate to churn?**
+16. Tracked alongside geography on the **Churn Overview** page while overall churn stays concentrated in **Germany, women, and ages 40+**.
+17. **What are the monthly churn and retention trends?**
+18.  Monthly churn stays steady between **17.9% and 21.4%** with no strong seasonality—lowest in **February (17.90%)** and **July (18.03%)** and highest in **January (21.37%)** and **November (21.36%)**, indicating a structural pattern.
+19. **Who are the top 10 high-value customers who exited the bank?**
+20. The top 10 exited customers by estimated salary all earn around **~199K**, and **9 of 10 held only one product**, pointing to a cross-sell and engagement opportunity.
 ---
 
 ##  10. Business Recommendations
@@ -249,26 +257,8 @@ Based on the analytical framework, the following strategies can support customer
 
 ---
 
-##  12. Project Quality & Validation
 
-The dashboard was reviewed for analytical accuracy and visualization quality.
-
-Key improvements identified during the review include:
-
-- Correcting monthly churn and retention trend axes.
-- Using churn percentage instead of gender ID counts.
-- Comparing exited and retained customer tenure using separate measures.
-- Applying a Top 10 filter to high-value exited customers.
-- Correcting visual fields to display actual retained and exited customer counts.
-- Adding a dedicated Date table for accurate month sorting.
-- Removing duplicate DAX measures and validating data relationships.
-- Cross-checking dashboard KPIs against the source dataset.
-
-These validation steps help ensure reliable reporting and meaningful business insights.
-
----
-
-##  13. Project Outcome
+##  12. Project Outcome
 
 Developed a multi-page interactive Power BI dashboard that brings customer churn and retention analytics into a centralized reporting solution.
 
@@ -280,3 +270,4 @@ The project demonstrates how Power BI, DAX, Power Query, and data modeling can b
 **Domain:** Banking & Financial Services  
 **Primary Tool:** Microsoft Power BI  
 **Author:** Stuti Tripathi
+
